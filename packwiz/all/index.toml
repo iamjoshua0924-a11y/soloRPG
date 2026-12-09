@@ -1,0 +1,16 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/entityculling-fabric-1.12.2-mc26.3.pw.toml"
+hash = "32e5b79cde38be350de187e95f673e1480a85118ca5625146521332fa37989d1"
+metafile = true
+
+[[files]]
+file = "mods/ferritecore-9.0.0-fabric.pw.toml"
+hash = "85bcaa74b50444e008447faa7020d75c13caaea00d4e8c8ed22fd4c1ac6200fc"
+metafile = true
+
+[[files]]
+file = "mods/sodium-fabric-0.9.2+mc26.3.pw.toml"
+hash = "95afcd13ce17f58d027ce86d54fbfb094669d7c6d2387777c4432dae0bf88bc8"
+metafile = true

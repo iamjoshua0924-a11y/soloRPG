@@ -1,0 +1,13 @@
+name = "솔로플레이서버"
+author = "SoloRun"
+version = "0.2.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "08f0a289ecaa37b757bbe87dc3cac58e2c5b478d0a9639ef0cdd0df59450610e"
+
+[versions]
+minecraft = "26.3"
+fabric = "0.20.1"
