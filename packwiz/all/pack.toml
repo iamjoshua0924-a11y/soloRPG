@@ -1,12 +1,12 @@
 name = "솔로플레이서버"
 author = "SoloRun"
-version = "0.2.1"
+version = "0.3.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "f32725f06abe476bac10bd56fed1aecf8c72f0c29a9d0552343be4fbba8ee937"
+hash = "e104fc7b95ec951c6c9e04e65100370fadbe2c87eb17b43813a1f7b80bfac922"
 
 [versions]
 minecraft = "26.3"

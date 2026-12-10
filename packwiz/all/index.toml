@@ -1,6 +1,11 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/iris.properties"
+hash = "7966686d72372b327f9d0a3b217d293f0c414200112889a5259402cec3a62478"
+preserve = true
+
+[[files]]
 file = "mods/entityculling-fabric-1.12.2-mc26.3.pw.toml"
 hash = "32e5b79cde38be350de187e95f673e1480a85118ca5625146521332fa37989d1"
 metafile = true
@@ -16,6 +21,16 @@ hash = "85bcaa74b50444e008447faa7020d75c13caaea00d4e8c8ed22fd4c1ac6200fc"
 metafile = true
 
 [[files]]
+file = "mods/iris-fabric-1.11.7+mc26.3.pw.toml"
+hash = "335605823c7858ab71ac52c4ecc9ec98f96dd8f1daf92edf327a33e560b6c419"
+metafile = true
+
+[[files]]
 file = "mods/sodium-fabric-0.9.2+mc26.3.pw.toml"
 hash = "95afcd13ce17f58d027ce86d54fbfb094669d7c6d2387777c4432dae0bf88bc8"
+metafile = true
+
+[[files]]
+file = "shaderpacks/ComplementaryReimagined_r5.10.1.pw.toml"
+hash = "338c09eb5fe2e158f1fde464c190af0b0b464162bc5afa0edc5be5d8dc695a5f"
 metafile = true
