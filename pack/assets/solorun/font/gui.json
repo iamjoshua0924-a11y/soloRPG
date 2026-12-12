@@ -1,0 +1,1444 @@
+{
+ "providers": [
+  {
+   "type": "space",
+   "advances": {
+    "\uf801": -8,
+    "\uf803": -1,
+    "\uf804": -177,
+    "\uf805": 8
+   }
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_fire_00.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue100"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_fire_01.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue101"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_fire_02.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue102"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_fire_10.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue103"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_fire_11.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue104"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_fire_12.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue105"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_fire_20.png",
+   "ascent": -115,
+   "height": 64,
+   "chars": [
+    "\ue106"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_fire_21.png",
+   "ascent": -115,
+   "height": 64,
+   "chars": [
+    "\ue107"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_fire_22.png",
+   "ascent": -115,
+   "height": 64,
+   "chars": [
+    "\ue108"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_fire_30.png",
+   "ascent": -179,
+   "height": 12,
+   "chars": [
+    "\ue109"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_fire_31.png",
+   "ascent": -179,
+   "height": 12,
+   "chars": [
+    "\ue10a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_fire_32.png",
+   "ascent": -179,
+   "height": 12,
+   "chars": [
+    "\ue10b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_ice_00.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue110"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_ice_01.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue111"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_ice_02.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue112"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_ice_10.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue113"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_ice_11.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue114"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_ice_12.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue115"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_ice_20.png",
+   "ascent": -115,
+   "height": 64,
+   "chars": [
+    "\ue116"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_ice_21.png",
+   "ascent": -115,
+   "height": 64,
+   "chars": [
+    "\ue117"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_ice_22.png",
+   "ascent": -115,
+   "height": 64,
+   "chars": [
+    "\ue118"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_ice_30.png",
+   "ascent": -179,
+   "height": 12,
+   "chars": [
+    "\ue119"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_ice_31.png",
+   "ascent": -179,
+   "height": 12,
+   "chars": [
+    "\ue11a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_ice_32.png",
+   "ascent": -179,
+   "height": 12,
+   "chars": [
+    "\ue11b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_dark_00.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue120"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_dark_01.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue121"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_dark_02.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue122"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_dark_10.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue123"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_dark_11.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue124"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_dark_12.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue125"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_dark_20.png",
+   "ascent": -115,
+   "height": 64,
+   "chars": [
+    "\ue126"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_dark_21.png",
+   "ascent": -115,
+   "height": 64,
+   "chars": [
+    "\ue127"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_dark_22.png",
+   "ascent": -115,
+   "height": 64,
+   "chars": [
+    "\ue128"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_dark_30.png",
+   "ascent": -179,
+   "height": 12,
+   "chars": [
+    "\ue129"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_dark_31.png",
+   "ascent": -179,
+   "height": 12,
+   "chars": [
+    "\ue12a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_dark_32.png",
+   "ascent": -179,
+   "height": 12,
+   "chars": [
+    "\ue12b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_shock_00.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue1b0"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_shock_01.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue1b1"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_shock_02.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue1b2"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_shock_10.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue1b3"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_shock_11.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue1b4"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_shock_12.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue1b5"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_shock_20.png",
+   "ascent": -115,
+   "height": 64,
+   "chars": [
+    "\ue1b6"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_shock_21.png",
+   "ascent": -115,
+   "height": 64,
+   "chars": [
+    "\ue1b7"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_shock_22.png",
+   "ascent": -115,
+   "height": 64,
+   "chars": [
+    "\ue1b8"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_shock_30.png",
+   "ascent": -179,
+   "height": 12,
+   "chars": [
+    "\ue1b9"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_shock_31.png",
+   "ascent": -179,
+   "height": 12,
+   "chars": [
+    "\ue1ba"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_shock_32.png",
+   "ascent": -179,
+   "height": 12,
+   "chars": [
+    "\ue1bb"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_phys_00.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue1c0"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_phys_01.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue1c1"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_phys_02.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue1c2"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_phys_10.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue1c3"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_phys_11.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue1c4"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_phys_12.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue1c5"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_phys_20.png",
+   "ascent": -115,
+   "height": 64,
+   "chars": [
+    "\ue1c6"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_phys_21.png",
+   "ascent": -115,
+   "height": 64,
+   "chars": [
+    "\ue1c7"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_phys_22.png",
+   "ascent": -115,
+   "height": 64,
+   "chars": [
+    "\ue1c8"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_phys_30.png",
+   "ascent": -179,
+   "height": 12,
+   "chars": [
+    "\ue1c9"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_phys_31.png",
+   "ascent": -179,
+   "height": 12,
+   "chars": [
+    "\ue1ca"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/skill_phys_32.png",
+   "ascent": -179,
+   "height": 12,
+   "chars": [
+    "\ue1cb"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/stage_menu_00.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue130"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/stage_menu_01.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue131"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/stage_menu_02.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue132"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/stage_menu_10.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue133"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/stage_menu_11.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue134"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/stage_menu_12.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue135"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/stage_menu_20.png",
+   "ascent": -115,
+   "height": 40,
+   "chars": [
+    "\ue136"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/stage_menu_21.png",
+   "ascent": -115,
+   "height": 40,
+   "chars": [
+    "\ue137"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/stage_menu_22.png",
+   "ascent": -115,
+   "height": 40,
+   "chars": [
+    "\ue138"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/lobby_00.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue140"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/lobby_01.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue141"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/lobby_02.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue142"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/lobby_10.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue143"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/lobby_11.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue144"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/lobby_12.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue145"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/lobby_20.png",
+   "ascent": -115,
+   "height": 40,
+   "chars": [
+    "\ue146"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/lobby_21.png",
+   "ascent": -115,
+   "height": 40,
+   "chars": [
+    "\ue147"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/lobby_22.png",
+   "ascent": -115,
+   "height": 40,
+   "chars": [
+    "\ue148"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/shop_00.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue150"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/shop_01.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue151"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/shop_02.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue152"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/shop_10.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue153"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/shop_11.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue154"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/shop_12.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue155"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/shop_20.png",
+   "ascent": -115,
+   "height": 40,
+   "chars": [
+    "\ue156"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/shop_21.png",
+   "ascent": -115,
+   "height": 40,
+   "chars": [
+    "\ue157"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/shop_22.png",
+   "ascent": -115,
+   "height": 40,
+   "chars": [
+    "\ue158"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/pick_00.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue160"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/pick_01.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue161"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/pick_02.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue162"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/pick_10.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue163"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/pick_11.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue164"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/pick_12.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue165"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/pick_20.png",
+   "ascent": -115,
+   "height": 40,
+   "chars": [
+    "\ue166"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/pick_21.png",
+   "ascent": -115,
+   "height": 40,
+   "chars": [
+    "\ue167"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/pick_22.png",
+   "ascent": -115,
+   "height": 40,
+   "chars": [
+    "\ue168"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/confirm_00.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue170"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/confirm_01.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue171"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/confirm_02.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue172"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/confirm_10.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue173"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/confirm_11.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue174"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/confirm_12.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue175"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/confirm_20.png",
+   "ascent": -115,
+   "height": 40,
+   "chars": [
+    "\ue176"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/confirm_21.png",
+   "ascent": -115,
+   "height": 40,
+   "chars": [
+    "\ue177"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/confirm_22.png",
+   "ascent": -115,
+   "height": 40,
+   "chars": [
+    "\ue178"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/forge_00.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue180"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/forge_01.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue181"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/forge_02.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue182"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/forge_10.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue183"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/forge_11.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue184"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/forge_12.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue185"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/forge_20.png",
+   "ascent": -115,
+   "height": 64,
+   "chars": [
+    "\ue186"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/forge_21.png",
+   "ascent": -115,
+   "height": 64,
+   "chars": [
+    "\ue187"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/forge_22.png",
+   "ascent": -115,
+   "height": 64,
+   "chars": [
+    "\ue188"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/forge_30.png",
+   "ascent": -179,
+   "height": 30,
+   "chars": [
+    "\ue189"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/forge_31.png",
+   "ascent": -179,
+   "height": 30,
+   "chars": [
+    "\ue18a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/forge_32.png",
+   "ascent": -179,
+   "height": 30,
+   "chars": [
+    "\ue18b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/relic_00.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue190"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/relic_01.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue191"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/relic_02.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue192"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/relic_10.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue193"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/relic_11.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue194"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/relic_12.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue195"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/relic_20.png",
+   "ascent": -115,
+   "height": 64,
+   "chars": [
+    "\ue196"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/relic_21.png",
+   "ascent": -115,
+   "height": 64,
+   "chars": [
+    "\ue197"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/relic_22.png",
+   "ascent": -115,
+   "height": 64,
+   "chars": [
+    "\ue198"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/relic_30.png",
+   "ascent": -179,
+   "height": 30,
+   "chars": [
+    "\ue199"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/relic_31.png",
+   "ascent": -179,
+   "height": 30,
+   "chars": [
+    "\ue19a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/relic_32.png",
+   "ascent": -179,
+   "height": 30,
+   "chars": [
+    "\ue19b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/rank_00.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue1a0"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/rank_01.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue1a1"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/rank_02.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue1a2"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/rank_10.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue1a3"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/rank_11.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue1a4"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/rank_12.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue1a5"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/rank_20.png",
+   "ascent": -115,
+   "height": 64,
+   "chars": [
+    "\ue1a6"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/rank_21.png",
+   "ascent": -115,
+   "height": 64,
+   "chars": [
+    "\ue1a7"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/rank_22.png",
+   "ascent": -115,
+   "height": 64,
+   "chars": [
+    "\ue1a8"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/rank_30.png",
+   "ascent": -179,
+   "height": 30,
+   "chars": [
+    "\ue1a9"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/rank_31.png",
+   "ascent": -179,
+   "height": 30,
+   "chars": [
+    "\ue1aa"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/rank_32.png",
+   "ascent": -179,
+   "height": 30,
+   "chars": [
+    "\ue1ab"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/hard_00.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue1d0"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/hard_01.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue1d1"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/hard_02.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue1d2"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/hard_10.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue1d3"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/hard_11.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue1d4"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/hard_12.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue1d5"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/hard_20.png",
+   "ascent": -115,
+   "height": 40,
+   "chars": [
+    "\ue1d6"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/hard_21.png",
+   "ascent": -115,
+   "height": 40,
+   "chars": [
+    "\ue1d7"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/hard_22.png",
+   "ascent": -115,
+   "height": 40,
+   "chars": [
+    "\ue1d8"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/hard_offer_00.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue1e0"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/hard_offer_01.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue1e1"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/hard_offer_02.png",
+   "ascent": 13,
+   "height": 64,
+   "chars": [
+    "\ue1e2"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/hard_offer_10.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue1e3"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/hard_offer_11.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue1e4"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/hard_offer_12.png",
+   "ascent": -51,
+   "height": 64,
+   "chars": [
+    "\ue1e5"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/hard_offer_20.png",
+   "ascent": -115,
+   "height": 40,
+   "chars": [
+    "\ue1e6"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/hard_offer_21.png",
+   "ascent": -115,
+   "height": 40,
+   "chars": [
+    "\ue1e7"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "solorun:gui/hard_offer_22.png",
+   "ascent": -115,
+   "height": 40,
+   "chars": [
+    "\ue1e8"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "model": {
+  "type": "minecraft:model",
+  "model": "solorun:item/fx_ring_1",
+  "tints": [
+   {
+    "type": "minecraft:dye",
+    "default": -1
+   },
+   {
+    "type": "minecraft:constant",
+    "value": -1
+   }
+  ]
+ }
+}

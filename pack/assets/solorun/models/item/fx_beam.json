@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "solorun:item/fx_beam",
+  "layer1": "solorun:item/fx_beam_core"
+ }
+}
