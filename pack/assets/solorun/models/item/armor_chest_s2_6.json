@@ -1,6 +1,0 @@
-{
- "parent": "minecraft:item/generated",
- "textures": {
-  "layer0": "solorun:item/armor_chest_s2_6"
- }
-}

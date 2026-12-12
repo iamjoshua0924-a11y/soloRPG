@@ -1,7 +1,0 @@
-{
- "parent": "minecraft:item/generated",
- "textures": {
-  "layer0": "solorun:item/fx_orb_2",
-  "layer1": "solorun:item/fx_orb_2_core"
- }
-}
