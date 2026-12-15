@@ -1,12 +1,12 @@
 name = "나홀로 용사"
 author = "SoloRun"
-version = "0.4.0"
+version = "0.4.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "e104fc7b95ec951c6c9e04e65100370fadbe2c87eb17b43813a1f7b80bfac922"
+hash = "675ee8032a5ed3c40f227edae5a319c5e3dbe3e7b52c4a4e54585544c482ed97"
 
 [versions]
 minecraft = "26.3"

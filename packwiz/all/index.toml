@@ -34,3 +34,13 @@ metafile = true
 file = "shaderpacks/ComplementaryReimagined_r5.10.1.pw.toml"
 hash = "338c09eb5fe2e158f1fde464c190af0b0b464162bc5afa0edc5be5d8dc695a5f"
 metafile = true
+
+[[files]]
+file = "config/voicechat/voicechat-client.properties"
+hash = "0eb0cb643634b158423a92f90128f03c16fbfc172a9b765c119fd5b797640fd0"
+preserve = true
+
+[[files]]
+file = "mods/voicechat-fabric-2.6.27+26.3.pw.toml"
+hash = "42e372ed9297f9c03eec9b7a7ea55c1fce385620be7955bec31d0e3b9c03e4ba"
+metafile = true
