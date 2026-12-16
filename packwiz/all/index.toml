@@ -44,3 +44,8 @@ preserve = true
 file = "mods/voicechat-fabric-2.6.27+26.3.pw.toml"
 hash = "42e372ed9297f9c03eec9b7a7ea55c1fce385620be7955bec31d0e3b9c03e4ba"
 metafile = true
+
+[[files]]
+file = "options.txt"
+hash = "3b7213ad8b78c16ac30372fb1a0959cf3d14cddf50628028fd5662d73ab571dd"
+preserve = true
